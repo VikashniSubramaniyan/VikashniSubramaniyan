@@ -1,40 +1,48 @@
-# Hi there 👋, I'm Vikashni
+<h1 align="center">Vikashni V S</h1>
 
-🎓 Electronics and Communication Engineering Student at SRM Institute of Science and Technology
+<p align="center"><b>Final-Year ECE Student &nbsp;|&nbsp; Embedded Systems &nbsp;|&nbsp; IoT &nbsp;|&nbsp; Firmware Development</b></p>
 
-## 👩‍💻 About Me
-- 🎓 Final-year ECE student at SRM Institute of Science and Technology
-- 💻 Interested in Embedded Systems, IoT, and Firmware Development
-- 🔧 Building projects using ESP32, Arduino, and sensors
-- 🎯 Looking for Embedded Systems & IoT Internship opportunities
-
-🌱 Currently Learning • Embedded C • FreeRTOS • PCB Design • Git & GitHub
-
-## 📊 GitHub Stats
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VikashniSubramaniyan&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VikashniSubramaniyan&layout=compact&theme=tokyonight)
-
-## 🔥 GitHub Streak
-[![GitHub Streak](https://streak-stats.demolab.com?user=VikashniSubramaniyan&theme=tokyonight)](https://git.io/streak-stats)
-
-## 🛠️ Skills
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,arduino,git,github,vscode,linux" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/vikashni-subramaniyan1025"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
-**Hardware & Platforms**
-- ESP32
-- PCB Design (EasyEDA)
-- Sensors & IoT
+---
 
+## Profile
 
-## 🚀 Projects
-- 📡 **ESP32 Projects** – Collection of IoT and embedded projects using ESP32.
+Electronics and Communication Engineering student at SRM Institute of Science and Technology, Kattankulathur (Class of 2027). I design and build hardware-software systems using ESP32, Arduino and sensor integration, backed by industry internships and hands-on projects. I am seeking graduate opportunities in embedded systems and IoT.
 
+## Technical Expertise
 
-## 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Vikashni%20Subramaniyan-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vikashni-subramaniyan1025)
+| Area | Technologies |
+| --- | --- |
+| Programming | C, C++, Python |
+| Embedded Platforms | ESP32, ESP32-CAM, Arduino |
+| Real-Time Systems | QNX Neutrino, POSIX Threads |
+| IoT and Sensing | Sensor Integration, NFC, Triboelectric (TENG) Sensing |
+| Security | SHA-256 Hashing, RSA Digital Signatures |
+| Tools | EasyEDA, Flask, Git, GitHub |
 
-⭐ Thanks for visiting my profile!
-![](https://komarev.com/ghpvc/?username=VikashniSubramaniyan&color=blue)
+## Experience
 
+**Head of R&D Intern, Defendair Technologies**
+Worked on ESP32-based drone systems.
+
+**Intern, Pantech Prolabs**
+Worked on embedded and IoT modules.
+
+## Featured Projects
+
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| **Smart Assistive Shoe** | Wearable assistive system for obstacle detection | ESP32-CAM, Machine Learning |
+| **QNX-RTMON** | Multithreaded fault detection and recovery demonstrator using simulated system metrics and fault injection (team project) | C, QNX Neutrino, POSIX Threads |
+| **Secure OTA Firmware Update** | Software-based verification of firmware integrity and authenticity with a monitoring dashboard (team project) | SHA-256, RSA, Flask |
+| **TENG-Based Gait Analysis System** | Gait analysis using triboelectric sensing | TENG Sensors |
+| **Smart NFC Digital Wallet Dispenser** | NFC-based system combining authentication, control logic and hardware-software integration | NFC, Embedded Systems |
+
+## Achievements and Leadership
+
+- **First Place:** Developed a fully functional Tesla Coil, SRM IST, 2024
+- **Volunteer Lead, SRMIST:** Coordinated technical events and served as MC for an IEEE conference
+- **Technical Member, E-Club, SRMIST:** Contributed to electronics projects and technical workshops
