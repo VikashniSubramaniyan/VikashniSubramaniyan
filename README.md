@@ -16,12 +16,13 @@ Electronics and Communication Engineering student at SRM Institute of Science an
 
 | Area | Technologies |
 | --- | --- |
-| Programming | C, C++, Python |
+| Programming | C, C++, Python, SQL, JavaScript |
 | Embedded Platforms | ESP32, ESP32-CAM, Arduino |
 | Real-Time Systems | QNX Neutrino, POSIX Threads |
 | IoT and Sensing | Sensor Integration, NFC, Triboelectric (TENG) Sensing |
 | Security | SHA-256 Hashing, RSA Digital Signatures |
-| Tools | EasyEDA, Flask, Git, GitHub |
+| Data and Web | SQL (SQLite), pandas, matplotlib, FastAPI, React |
+| Tools | EasyEDA, Git, GitHub |
 
 ## Experience
 
@@ -35,10 +36,13 @@ Worked on embedded and IoT modules.
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
-| **Smart Assistive Shoe** | Wearable assistive system for obstacle detection | ESP32-CAM, Machine Learning |
-| **QNX-RTMON** | Multithreaded fault detection and recovery demonstrator using simulated system metrics and fault injection (team project) | C, QNX Neutrino, POSIX Threads |
-| **Secure OTA Firmware Update** | Software-based verification of firmware integrity and authenticity with a monitoring dashboard (team project) | SHA-256, RSA, Flask |
-| **TENG-Based Gait Analysis System** | Gait analysis using triboelectric sensing | TENG Sensors |
+| **[QNX-RTMON](https://github.com/VikashniSubramaniyan/qnx-rtmon)** | Multithreaded fault detection and recovery demonstrator using simulated system metrics and fault injection (team project) | C, QNX Neutrino, POSIX Threads |
+| **[Secure OTA Firmware Update](https://github.com/VikashniSubramaniyan/secure-ota-update)** | Software-based verification of firmware integrity and authenticity with a monitoring dashboard (team project) | SHA-256, RSA, FastAPI, React |
+| **[TENG Energy Harvesting](https://github.com/VikashniSubramaniyan/teng-energy-harvest)** | Self-powered ESP32 system that harvests energy from walking, with obstacle detection and pressure-based gait sensing (team project) | ESP32, TENG, ultrasonic, IR, FSR |
+| **Smart Assistive Shoe** | Wearable assistive system for obstacle detection. Source code is kept private while intellectual property protection is pursued | ESP32-CAM, Machine Learning |
+| **[Placement Analytics Pipeline](https://github.com/VikashniSubramaniyan/placement-analytics-pipeline)** | Python ETL into a SQL warehouse with data-quality checks, window-function analytics and Power BI-ready exports (synthetic data) | Python, pandas, SQLite, SQL |
+| **[Placement Tracker (SQL)](https://github.com/VikashniSubramaniyan/placement-tracker-sql)** | Relational schema, sample data and queries for tracking campus placement applications | SQL |
+| **[Study Tracker](https://github.com/VikashniSubramaniyan/study-tracker)** | Study session tracker with daily goals and per-subject totals, running offline in the browser | JavaScript |
 | **Smart NFC Digital Wallet Dispenser** | NFC-based system combining authentication, control logic and hardware-software integration | NFC, Embedded Systems |
 
 ## Achievements and Leadership
